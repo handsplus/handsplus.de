@@ -1,0 +1,475 @@
+[
+  {
+    "source": "/überuns",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/ueber-uns",
+    "permanent": true
+  },
+  {
+    "source": "/about-4",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/ueber-uns",
+    "permanent": true
+  },
+  {
+    "source": "/leistung-hseq",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/leistungen",
+    "permanent": true
+  },
+  {
+    "source": "/post/akteure-im-arbeitsschutz-wer-kümmert-sich-um-was",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/akteure-arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/muss-der-arbeitgeber-getränke-zur-verfügung-stellen",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/getraenke-am-arbeitsplatz",
+    "permanent": true
+  },
+  {
+    "source": "/post/welche-auswirkungen-hat-eine-nicht-erfolgte-bestellung-einer-fachkraft-für-arbeitssicherheit",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/bestellung-fachkraft-arbeitssicherheit",
+    "permanent": true
+  },
+  {
+    "source": "/post/wann-brauche-ich-eine-fachkraft-für-arbeitssicherheit",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/bestellung-fachkraft-arbeitssicherheit",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-beim-umgang-mit-lithium-ionen-batterien-begriffsbestimmungen",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/brandschutz-lithium-ionen-batterien",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-brennbare-stoffe-gefahren-und-eigenschaften",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/brandschutz-brennbare-stoffe",
+    "permanent": true
+  },
+  {
+    "source": "/post/dguv-vorschrift-1-grundsätze-der-prävention-im-arbeitsschutz",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/dguv-vorschrift-2",
+    "permanent": true
+  },
+  {
+    "source": "/post/arbeitssicherheit-gefährdungsbeurteilung",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/gefaehrdungsbeurteilung-ablauf",
+    "permanent": true
+  },
+  {
+    "source": "/post/arbeitssicherheit-auf-baustellen-sigeko-sicherheits-und-gesundheitsschutzkoordinator",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/sigeko",
+    "permanent": true
+  },
+  {
+    "source": "/post/arbeitsschutz",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutzbeauftragte",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/brandschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/mobbing-am-arbeitsplatz-ursachen-folgen-und-prävention",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/psychische-gefaehrdungsbeurteilung-arbeitsplatz",
+    "permanent": true
+  },
+  {
+    "source": "/post/pflichtenübertragung-im-arbeitsschutz",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/sicherheitsbeauftragte-sibe",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/wem-muss-die-fachkraft-für-arbeitssicherheit-unterstellt-werden",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/wie-ist-der-arbeitsschutz-organisiert",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-erlaubnisschein-für-schweiß-schneid-löt-auftau-und-trennschleifarbeiten",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/brandschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/effektiver-brandschutz-warum-sprinkleranlagen-leben-retten-und-mythen-widerlegen",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/brandschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-brandbekämpfung-von-elektrofahrzeugen",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/brandschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/muss-eine-ladestation-für-elektro-autos-in-garagen-genehmigt-werden",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/elektrosicherheit",
+    "permanent": true
+  },
+  {
+    "source": "/post/dguv-vorschrift-2",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/dguv-vorschrift-2",
+    "permanent": true
+  },
+  {
+    "source": "/post/fachkraft-für-arbeitssicherheit",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://arbeitssicherheit.nrw/fachkraft-fuer-arbeitssicherheit-koeln",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-löschmittelauswahl-nach-brandklasse",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://brandschutzkoeln.com/ratgeber/brandklassen-loeschertypen-feuerloescher-din-en-2",
+    "permanent": true
+  },
+  {
+    "source": "/wissen/ratgeber/sigeko-baustelle",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://sigeko.koeln/",
+    "permanent": true
+  },
+  {
+    "source": "/wissen/blog/getraenke-am-arbeitsplatz",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://arbeitssicherheit.nrw/blog/getraenke-arbeitsplatz-arbeitgeber",
+    "permanent": true
+  },
+  {
+    "source": "/%C3%BCberuns",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/ueber-uns",
+    "permanent": true
+  },
+  {
+    "source": "/post/akteure-im-arbeitsschutz-wer-k%C3%BCmmert-sich-um-was",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/akteure-arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/muss-der-arbeitgeber-getr%C3%A4nke-zur-verf%C3%BCgung-stellen",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/getraenke-am-arbeitsplatz",
+    "permanent": true
+  },
+  {
+    "source": "/post/welche-auswirkungen-hat-eine-nicht-erfolgte-bestellung-einer-fachkraft-f%C3%BCr-arbeitssicherheit",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/bestellung-fachkraft-arbeitssicherheit",
+    "permanent": true
+  },
+  {
+    "source": "/post/wann-brauche-ich-eine-fachkraft-f%C3%BCr-arbeitssicherheit",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/bestellung-fachkraft-arbeitssicherheit",
+    "permanent": true
+  },
+  {
+    "source": "/post/dguv-vorschrift-1-grunds%C3%A4tze-der-pr%C3%A4vention-im-arbeitsschutz",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/dguv-vorschrift-2",
+    "permanent": true
+  },
+  {
+    "source": "/post/arbeitssicherheit-gef%C3%A4hrdungsbeurteilung",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/gefaehrdungsbeurteilung-ablauf",
+    "permanent": true
+  },
+  {
+    "source": "/post/mobbing-am-arbeitsplatz-ursachen-folgen-und-pr%C3%A4vention",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/wissen/blog/psychische-gefaehrdungsbeurteilung-arbeitsplatz",
+    "permanent": true
+  },
+  {
+    "source": "/post/pflichten%C3%BCbertragung-im-arbeitsschutz",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/wem-muss-die-fachkraft-f%C3%BCr-arbeitssicherheit-unterstellt-werden",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/arbeitsschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-erlaubnisschein-f%C3%BCr-schwei%C3%9F-schneid-l%C3%B6t-auftau-und-trennschleifarbeiten",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/brandschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-brandbek%C3%A4mpfung-von-elektrofahrzeugen",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/brandschutz",
+    "permanent": true
+  },
+  {
+    "source": "/post/muss-eine-ladestation-f%C3%BCr-elektro-autos-in-garagen-genehmigt-werden",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://handsplus.de/elektrosicherheit",
+    "permanent": true
+  },
+  {
+    "source": "/post/fachkraft-f%C3%BCr-arbeitssicherheit",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://arbeitssicherheit.nrw/fachkraft-fuer-arbeitssicherheit-koeln",
+    "permanent": true
+  },
+  {
+    "source": "/post/brandschutz-l%C3%B6schmittelauswahl-nach-brandklasse",
+    "has": [
+      {
+        "type": "host",
+        "value": "www.handsplus.de"
+      }
+    ],
+    "destination": "https://brandschutzkoeln.com/ratgeber/brandklassen-loeschertypen-feuerloescher-din-en-2",
+    "permanent": true
+  }
+]
