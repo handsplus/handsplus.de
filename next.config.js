@@ -97,13 +97,15 @@ const nextConfig = {
     return out;
   },
   /**
-   * Legacy-Wix + www.handsplus.de → ein Hop in middleware.ts (NFC).
-   * Hier nur Alias-Domains und interne Blog-Umzüge.
+   * Legacy-Wix: Apex in middleware.ts (NFC).
+   * www.handsplus.de: Next-Redirects → Endziel in einem Hop (wenn www am Projekt hängt).
    */
   async redirects() {
     const target = "https://handsplus.de";
+    const wwwLegacy = require("./scripts/_p1-4-www-redirects.json");
 
     return [
+      ...wwwLegacy,
       {
         source: "/:path*",
         has: [{ type: "host", value: "arbeitsschutzkoeln.de" }],
