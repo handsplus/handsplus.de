@@ -26,10 +26,7 @@ function ReviewCard({ review }: { review: GoogleReview }) {
       <figcaption className="mt-5 pt-4 border-t border-slate-100 text-sm text-slate-600">
         <span className="font-semibold text-slate-900">{review.author}</span>
         {review.role && <span className="text-slate-500"> · {review.role}</span>}
-        <span className="block mt-0.5 text-xs text-slate-500">
-          Google-Bewertung
-          {review.relativeTime ? ` · ${review.relativeTime}` : ""}
-        </span>
+        <span className="block mt-0.5 text-xs text-slate-500">Google-Bewertung</span>
       </figcaption>
     </figure>
   );

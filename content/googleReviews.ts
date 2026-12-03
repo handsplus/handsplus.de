@@ -78,9 +78,18 @@ export const googleReviews: GoogleReview[] = [
     id: "11-burgers",
     author: "11 Burgers",
     stars: 5,
-    relativeTime: "vor 7 Monaten",
+    relativeTime: "vor einem Jahr",
     topic: "Brandschutz",
     quote:
-      "Wir haben im Rahmen unserer Baugenehmigung mit Health and Safety+ im Bereich Brandschutz zusammengearbeitet und sind äußerst zufrieden. Das Team war sehr kompetent, zuverlässig und hat uns während des gesamten Prozesses professionell begleitet. Absolut empfehlenswert für jedes Bauvorhaben!",
+      "Wir haben im Rahmen unserer Baugenehmigung mit Firma im Bereich Brandschutz zusammengearbeitet und sind äußerst zufrieden. Das Team war sehr kompetent, zuverlässig und hat uns während des gesamten Prozesses professionell begleitet. Absolut empfehlenswert für jedes Bauvorhaben!",
+  },
+  {
+    id: "luigi-casula",
+    author: "Luigi Casula",
+    role: "Local Guide",
+    stars: 5,
+    topic: "Arbeitsschutz & Brandschutz",
+    quote:
+      "Bei Herr Korkae fühlt man sich gut aufgehoben bei ihm steht nicht nur die Firma im Fokus Sondern auch der Mensch Beratungen gehen zeitnah und unkompliziert hier werden alle Bedürfnisse abgedeckt wie Arbeitssicherheit Brandschutz Elektrosicherheit und Qualitäts und Umweltmamgement    sehr zu empfehlen !!",
   },
 ];
