@@ -269,11 +269,11 @@ export default function HomePage() {
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
             Unsere Leistungen im Überblick
           </h2>
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="partner-cards-3d mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((s) => {
               const hasImage = "image" in s && s.image;
               return (
-                <div key={s.href} className="border border-slate-200 rounded-xl bg-white hover:border-primary-200 hover:shadow-md transition-[border-color,box-shadow] duration-200 overflow-hidden">
+                <div key={s.href} className="partner-card-3d border border-slate-200 rounded-xl bg-white hover:border-primary-200 overflow-hidden transition-[border-color] duration-200">
                   {hasImage ? (
                     <>
                       <div className="relative h-48 w-full">
@@ -344,7 +344,7 @@ export default function HomePage() {
       </section>
 
       <GoogleReviewSection
-        ids={["aykut-torbali", "lena-hassert"]}
+        ids={["aykut-torbali", "lena-hassert", "11-burgers", "luigi-casula"]}
         className="lg:py-24"
         footerNote={
           <>
