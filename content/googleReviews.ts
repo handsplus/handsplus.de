@@ -86,7 +86,6 @@ export const googleReviews: GoogleReview[] = [
   {
     id: "luigi-casula",
     author: "Luigi Casula",
-    role: "Local Guide",
     stars: 5,
     topic: "Arbeitsschutz & Brandschutz",
     quote:
